@@ -143,7 +143,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -169,7 +169,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -195,14 +195,14 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
         "result": "opened",
         "model": "moto g(10)",
-        "page": "com.android.settings/com.android.settings.Settings$ManageApplicationsActivity",
-        "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ManageApplicationsActivity"
+        "page": "com.android.settings/com.android.settings.Settings$HighPowerApplicationsActivity",
+        "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$HighPowerApplicationsActivity"
       }
     ],
     "aosp.power-saver.settings": [
@@ -221,7 +221,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -247,7 +247,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -273,7 +273,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -299,7 +299,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -325,7 +325,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -393,7 +393,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -419,7 +419,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -445,7 +445,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -471,7 +471,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -497,7 +497,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -523,7 +523,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -549,7 +549,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -575,7 +575,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
@@ -601,7 +601,7 @@
       {
         "device": "motorola moto g(10)",
         "rom": "stock",
-        "romVersion": "",
+        "romVersion": "RRBS31.Q1-3-48-22",
         "sdk": 30,
         "date": "2026-12-13",
         "by": "FranciscoHonorat",
